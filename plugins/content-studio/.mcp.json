@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "content-studio": {
+      "type": "http",
+      "url": "https://tools.va-merel.nl/api/mcp"
+    }
+  }
+}

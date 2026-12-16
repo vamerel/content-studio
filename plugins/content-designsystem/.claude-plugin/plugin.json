@@ -1,0 +1,16 @@
+{
+  "name": "content-designsystem",
+  "version": "1.8.0",
+  "description": "Content Design System: één skill voor Claude Code, cs-designsystem (@designsystem of @daan). Bouwt de map Content Studio/Design System uit je eigen carrousels, reelomslagen en brandfoto's, met huisstijl.json: kleuren, fonts, logo's, kleurthema's en een template per slidetype voor de Design Studio in je Content Studio. Daan (cs-design) zet die huisstijl in Cowork in de studio. Hoort bij de plugin content-studio. Installeer hem alleen in Claude Code, niet in Chat & Cowork. Afgeschermd: de skill haalt zijn instructies op bij de connector Content Studio, na inloggen met je toegang tot Content Studio.",
+  "author": {
+    "name": "VA-Merel"
+  },
+  "keywords": [
+    "content studio",
+    "design system",
+    "huisstijl",
+    "carrousel",
+    "reel",
+    "instagram"
+  ]
+}
