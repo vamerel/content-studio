@@ -1,0 +1,10 @@
+<!-- haakje-achter-hoofd (laag: behind): het haakje in hoofdletters in de schreef, boven en achter het hoofd.
+     Het hoofd mag de onderkant net raken (dat geeft diepte), maar de woorden blijven leesbaar: zet top zo dat de
+     regels boven de kruin staan. Nodig: CUT_WINDOWS = [(0.0, einde haakje)] en cutout.py <project> --tot <einde + 0,3>. -->
+<div id="{{ID}}-blok" data-layout-allow-overlap data-layout-allow-occlusion></div>
+<style>
+#{{ID}}-blok { position:absolute; left:40px; top:245px; width:1000px; text-align:center; transform-origin:50% 100%; }
+.{{ID}}-r { font-family:var(--font-display); font-style:var(--display-style); font-weight:var(--display-weight);
+  font-size:118px; line-height:.98; letter-spacing:.005em; text-transform:uppercase; color:var(--c-box-ink);
+  text-shadow:0 2px 3px rgba(0,0,0,.30), 0 4px 30px rgba(0,0,0,.42); white-space:nowrap; }
+</style>

@@ -4,7 +4,7 @@
     "name": "VA-Merel"
   },
   "metadata": {
-    "description": "Claude Content Studio van VA-Merel: de plugin Content Studio en het Content Design System."
+    "description": "Claude Content Studio van VA-Merel: de plugin Content Studio, het Content Design System en Eline, je editor voor reels."
   },
   "plugins": [
     {
@@ -16,6 +16,11 @@
       "name": "content-designsystem",
       "source": "./plugins/content-designsystem",
       "description": "Content Design System: de skill cs-designsystem (@designsystem) voor Claude Content Studio. Alleen installeren in Claude Code."
+    },
+    {
+      "name": "eline",
+      "source": "./plugins/eline",
+      "description": "Eline, de editor van je Content Studio-team (@eline): knipt je reels, met ondertitels, een haakje en muziek. Nieuw, in test. Alleen installeren in Claude Code, met Google Drive voor desktop."
     }
   ]
 }

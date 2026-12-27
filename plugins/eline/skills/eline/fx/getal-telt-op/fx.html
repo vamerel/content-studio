@@ -1,0 +1,9 @@
+<!-- getal-telt-op (laag: top): klein, dus boven het hoofd: zet top zo dat de regel boven de kruin eindigt. een getal dat ze noemt, groot in haar kopfont, telt rustig op tot de waarde; een korte
+     regel eronder zegt waar het over gaat. Alleen een getal dat ze zelf zegt, nooit een verzonnen cijfer. -->
+<div id="{{ID}}-blok"><div id="{{ID}}-getal" data-layout-allow-overflow></div><div id="{{ID}}-regel"></div></div>
+<style>
+#{{ID}}-blok { position:absolute; left:90px; top:230px; width:900px; text-align:center; }
+#{{ID}}-getal { font:var(--display-style, normal) var(--display-weight, 700) 190px/1 var(--font-display); color:var(--c-light);
+  text-shadow:0 3px 18px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); font-variant-numeric:tabular-nums; white-space:nowrap; }
+#{{ID}}-regel { margin-top:10px; font:600 44px/1.2 var(--font-text); color:var(--c-light); text-shadow:0 2px 12px rgba(0,0,0,.6), 0 1px 3px rgba(0,0,0,.5); }
+</style>

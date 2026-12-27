@@ -1,0 +1,16 @@
+<!-- pagina-scroll (laag: top): een echte pagina in een kaart die rustig omhoog komt en langzaam naar beneden scrolt.
+     Zet de pagina als één lange afbeelding naast dit bestand: pagina.png (900 breed of breder, zo lang als de pagina). -->
+<div id="{{ID}}-kaart">
+  <div id="{{ID}}-balk"><i></i><i></i><i></i><span id="{{ID}}-adres"></span></div>
+  <div id="{{ID}}-venster" data-layout-allow-overflow><img id="{{ID}}-pagina" data-layout-allow-overflow src="fx/{{ID}}/pagina.png" alt=""></div>
+</div>
+<style>
+#{{ID}}-kaart { position:absolute; left:90px; top:300px; width:900px; height:980px; border-radius:14px; overflow:hidden;
+  background:var(--c-light); box-shadow:0 0 0 9px #FFFFFF, 0 18px 48px rgba(0,0,0,.26), 0 2px 6px rgba(0,0,0,.16); }
+#{{ID}}-balk { position:absolute; left:0; top:0; width:900px; height:54px; box-sizing:border-box; padding:0 22px; display:flex;
+  align-items:center; gap:9px; background:color-mix(in srgb, var(--c-light) 88%, var(--c-ink)); }
+#{{ID}}-balk i { width:13px; height:13px; border-radius:50%; background:color-mix(in srgb, var(--c-ink) 22%, transparent); display:block; }
+#{{ID}}-adres { margin-left:14px; font:400 22px/1 var(--font-text); color:var(--c-muted-light); white-space:nowrap; }
+#{{ID}}-venster { position:absolute; left:0; top:54px; width:900px; height:926px; overflow:hidden; }
+#{{ID}}-pagina { position:absolute; left:0; top:0; width:900px; height:auto; display:block; }
+</style>

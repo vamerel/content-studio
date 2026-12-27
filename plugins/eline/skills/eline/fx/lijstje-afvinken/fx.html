@@ -1,0 +1,13 @@
+<!-- lijstje-afvinken (laag: top): een kaart met haar punten; elk punt vinkt zich af op het woord waarop ze het noemt. -->
+<div id="{{ID}}-kaart"><div id="{{ID}}-kop"></div><div id="{{ID}}-lijst"></div></div>
+<style>
+#{{ID}}-kaart { position:absolute; left:110px; top:330px; width:860px; box-sizing:border-box; padding:46px 50px 30px; border-radius:18px;
+  background:var(--c-light); box-shadow:0 0 0 9px #FFFFFF, 0 18px 48px rgba(0,0,0,.26), 0 2px 6px rgba(0,0,0,.16); }
+#{{ID}}-kop { font:var(--display-style, normal) var(--display-weight, 700) 54px/1.1 var(--font-display); color:var(--c-ink); margin-bottom:30px; }
+.{{ID}}-punt { display:flex; align-items:center; gap:28px; padding:20px 0; border-top:1px solid color-mix(in srgb, var(--c-ink) 12%, transparent);
+  font:400 40px/1.25 var(--font-text); color:var(--c-ink); }
+.{{ID}}-vak { flex:none; width:52px; height:52px; border-radius:12px; border:3px solid color-mix(in srgb, var(--c-ink) 35%, transparent);
+  box-sizing:border-box; position:relative; }
+.{{ID}}-vul { position:absolute; left:-3px; top:-3px; width:52px; height:52px; border-radius:12px; background:var(--c-accent); opacity:0; }
+.{{ID}}-vink { position:absolute; left:-3px; top:-3px; }
+</style>

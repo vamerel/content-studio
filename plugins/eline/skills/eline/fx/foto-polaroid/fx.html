@@ -1,0 +1,12 @@
+<!-- foto-polaroid (laag: top): een echte foto (uit 5. Reels/4. Elementen) in een witte polaroidrand die zacht schuin
+     neerkomt, met een korte regel in haar handschrift eronder. Klein, dus naast of boven het hoofd: schuif left en top
+     zo dat het gezicht vrij blijft. Zet de foto als foto.jpg in deze map. -->
+<div id="{{ID}}-kaart"><div id="{{ID}}-raam"><img id="{{ID}}-foto" src="fx/{{ID}}/foto.jpg" alt=""></div><div id="{{ID}}-schrift"></div></div>
+<style>
+#{{ID}}-kaart { position:absolute; left:90px; top:260px; width:440px; box-sizing:border-box; padding:24px 24px 0; background:#FFFFFF;
+  box-shadow:0 18px 44px rgba(0,0,0,.28), 0 2px 6px rgba(0,0,0,.16); }
+#{{ID}}-raam { width:392px; height:420px; overflow:hidden; background:color-mix(in srgb, var(--c-ink) 10%, #FFFFFF); }
+#{{ID}}-foto { width:392px; height:420px; object-fit:cover; display:block; }
+#{{ID}}-schrift { height:104px; display:flex; align-items:center; justify-content:center; font-family:var(--font-hand);
+  font-weight:var(--hand-weight); font-size:52px; color:#2B2A27; white-space:nowrap; }
+</style>

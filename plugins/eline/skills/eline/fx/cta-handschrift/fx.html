@@ -1,0 +1,11 @@
+<!-- cta-handschrift (laag: top): een korte zin in het handschrift die zich schrijft, met een getekende pijl. -->
+<div id="{{ID}}-zin"><span id="{{ID}}-schrift"></span></div>
+<svg id="{{ID}}-pijl" viewBox="0 0 220 260" width="220" height="260"><path id="{{ID}}-lijn"
+  d="M40 20 C 140 40, 190 120, 150 230" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path
+  id="{{ID}}-punt" d="M118 206 L150 232 L172 196" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<style>
+#{{ID}}-zin { position:absolute; left:80px; top:1090px; width:760px; }
+#{{ID}}-schrift { display:inline-block; font-family:var(--font-hand); font-weight:var(--hand-weight); font-size:96px; line-height:1.1;
+  color:var(--c-light); text-shadow:0 2px 14px rgba(0,0,0,.35); white-space:nowrap; clip-path:inset(0 100% 0 0); }
+#{{ID}}-pijl { position:absolute; left:700px; top:1040px; color:var(--c-accent); filter:drop-shadow(0 2px 8px rgba(0,0,0,.3)); }
+</style>
