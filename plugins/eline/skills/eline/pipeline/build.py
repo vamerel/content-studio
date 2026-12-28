@@ -179,9 +179,10 @@ def boxes(E):
     """native text boxes (the Instagram classic text with a white background): hook, chapter labels, CTA"""
     html, js = [], []
     for i, B in enumerate(getattr(E, "BOXES", [])):
-        lines = "<br>".join(f'<span class="ln">{t}</span>' for t in B["text"].split("\n"))
+        # Eline: de regels horen bij elkaar; staan ze strak op elkaar, dan is dat geen botsing voor de controle
+        lines = "<br>".join(f'<span class="ln" data-layout-allow-overlap>{t}</span>' for t in B["text"].split("\n"))
         if B.get("sub"):                                   # Eline: een kleinere regel onder het haakje
-            lines += f'<br><span class="ln sub">{B["sub"]}</span>'
+            lines += f'<br><span class="ln sub" data-layout-allow-overlap>{B["sub"]}</span>'
         cls = ("nb " + B.get("cls", "")).strip()
         html.append(f'<div id="nb{i}" class="{cls}" data-layout-allow-overlap style="top:{B.get("top", 236)}px;">{lines}</div>')
         js.append(f"tl.set('#nb{i}', {{ opacity: 1 }}, q({B['at']:.3f}));")
