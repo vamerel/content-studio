@@ -156,6 +156,14 @@ def keuze(pad, effecten=None):
     eigen = os.path.join(os.environ.get("ELINE_HOME") or os.path.expanduser("~/eline"), "fx")
     maken = [e for e in aan if os.path.isdir(os.path.join(kit, "bibliotheek", e)) and not os.path.isdir(os.path.join(eigen, e))]
     print("eerst maken: " + (", ".join(maken) or "geen"))     # KIT/fx/bibliotheek/BIBLIOTHEEK.md
+    # wensen: gekozen in de studio (Bekijk alle effecten), maar nog niet gemaakt; niet gebruiken tot ze in effecten.json staan
+    bekend = set(aanbevolen) | set(ONTDEKKEN)
+    if effecten and os.path.exists(effecten):
+        bekend |= {e.get("naam") for e in json.load(open(effecten, encoding="utf-8")).get("effecten", [])}
+    wensen = [w for w in K.get("wensen", []) if isinstance(w, dict) and w.get("naam") and not w.get("weg") and w["naam"] not in bekend]
+    print("wensen: " + ("geen" if not wensen else ""))
+    for w in wensen:
+        print("  - {}: {} | {} | als {}".format(w["naam"], w.get("titel", ""), w.get("uitleg", ""), w.get("wanneer") or "het past"))
     print("uit: " + (", ".join(sorted(uit)) or "geen"))
     print("motief: " + (K.get("motief") or "geen"))
 
