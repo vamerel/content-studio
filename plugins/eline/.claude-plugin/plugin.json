@@ -1,6 +1,6 @@
 {
   "name": "eline",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Eline, de editor van je Content Studio-team, voor Claude Code (@eline). Bewerkt je reels: knippen, ondertitels per woord, een haakje als titel, je echte scherm of pagina op het juiste woord, een chatbalk die typt, zachte zooms, een CTA in handschrift, geluid onder je stem. Rustig en natuurlijk, niet zichtbaar AI. Werkt met de studio via Google Drive (video-afspraken van content-studio). Gebouwd op Reel Kit van Justyn Berkovits (MIT). Installeer hem alleen in Claude Code. Afgeschermd: de skill haalt zijn instructies op bij de connector Content Studio, na inloggen met je toegang tot Content Studio.",
   "author": {
     "name": "VA-Merel"
