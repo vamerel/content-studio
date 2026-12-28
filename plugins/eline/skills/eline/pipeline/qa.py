@@ -132,14 +132,14 @@ def rand(project, render, E, TL):
     return bad
 
 
-def phone_copy(render, E):
+def phone_copy(render, E, top=6e6):
     """Eline: de telefoonkopie die de studio afspeelt: 720 breed, in twee rondes gecodeerd zodat hij net onder de
     10 MB blijft en het hele budget gebruikt (scherper dan een vaste CRF op een korte reel). Beoordeel de reel hierop."""
     ph = os.path.splitext(render)[0] + "-phone.mp4"
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", render],
                                capture_output=True, text=True).stdout.strip())
     budget = 9.3e6 * 8 / dur                                   # bits per seconde, met wat ruimte voor de container
-    v = int(max(300e3, min(6e6, budget - 128e3)))
+    v = int(max(300e3, min(top, budget - 128e3)))
     log = os.path.join(os.path.dirname(ph), "phone2pass")
     common = ["-vf", f"scale={1280 if wide(E) else 720}:-2:flags=lanczos", "-c:v", "libx264", "-preset", "slow",
               "-b:v", str(v), "-maxrate", str(int(v * 1.6)), "-bufsize", str(int(v * 2)), "-pix_fmt", "yuv420p",

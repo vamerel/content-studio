@@ -4,6 +4,8 @@
 
   PY pipeline/studio.py <project> [--versie N] [--vraag "..."] [--bron "<opname>"] [--motief naam]
       -> <project>/studio/storyboard/storyboard.json + beat-01.jpg ... (540 breed)
+         <project>/studio/storyboard/kijkversie.mp4, alleen zolang er nog geen render is: de geknipte opname zonder
+           effecten, net onder 10 MB, zodat de studio hem kan afspelen
          <project>/studio/edit-vN.mp4 (1080x1920, de render zelf) en edit-vN-telefoon.mp4 (720 breed, net onder 10 MB)
          <project>/studio/upload.json: per bestand de Drive-map (relatief), het mimetype en de file reference
            sha256:<hash>:<pad> voor create_file in de Drive-connector
@@ -112,6 +114,12 @@ def export(project, versie, vraag, bron, motief):
             ph = phone_copy(src, E)
         shutil.copy(ph, tel)
         files.append(("", tel, "video/mp4"))
+    clean = os.path.join(project, "public", "clean.mp4")
+    if not full and os.path.exists(clean):
+        from qa import phone_copy
+        kijk = os.path.join(out, "storyboard", "kijkversie.mp4")
+        shutil.move(phone_copy(clean, E, top=2.5e6), kijk)  # klein houden: hij is om te kijken, en laadt zo sneller
+        files.append(("storyboard", kijk, "video/mp4"))
     files.append(("storyboard", os.path.join(out, "storyboard", "storyboard.json"), "application/json"))
     for f in sorted(glob.glob(os.path.join(out, "storyboard", "beat-*.jpg"))):
         files.append(("storyboard", f, "image/jpeg"))
