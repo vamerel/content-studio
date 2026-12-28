@@ -5,9 +5,10 @@ description: >
   Content Calendar in Notion. Draait als geplande taak, zonder dat jij iets hoeft te doen: elke
   ochtend zet Puk in de Ochtendtaak van Puk en Koen de posts die je goedkeurde van Klaar op
   Gepland, en op je vaste postmomenten (zelf te kiezen, bijvoorbeeld 08:00 en 19:00) gaat de
-  carrousel of post live (caption uit Notion, slides uit je Drive-map, posten via Composio).
+  carrousel, post, reel of proefreel live (caption uit Notion, slides of video uit je Drive-map,
+  posten via Composio).
   Daarna staat hij in Notion meteen op Live met de link naar de post. Puk mailt niet zelf: zijn
-  meldingen gaan naar Koen, die ze in de ochtendmail zet. Reels plaats je zelf. Vooruit plannen
+  meldingen gaan naar Koen, die ze in de ochtendmail zet. Vooruit plannen
   kan op deze route niet. Kent vier modi: ochtend, publiceren, avondcheck (optioneel) en
   proefrun. Bij @puk vraagt hij welke route je gebruikt als dat niet in je Content
   Studio-README staat. TRIGGERS op @puk, @publiceren, @cs-publiceren, de oude naam
